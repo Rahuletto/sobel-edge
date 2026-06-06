@@ -10,3 +10,6 @@ dependencies = [
     "pillow>=11.3.0",
     "scipy>=1.16.1",
 ]
+
+[tool.uv]
+constraint-dependencies = ["fonttools>=4.60.2"]
