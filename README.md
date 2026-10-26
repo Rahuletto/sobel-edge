@@ -94,6 +94,19 @@ edge-detection/
 └── uv.lock
 ```
 
+## Development tooling
+
+Linting and type checking use [ruff](https://docs.astral.sh/ruff/) and [ty](https://docs.astral.sh/ty/),
+declared in the `dev` extra. Install them with `uv sync --extra dev`, then run:
+
+| Command | What it does |
+|---------|--------------|
+| `make lint` | `ruff check .` |
+| `make format` | `ruff format .` |
+| `make typecheck` | `ty check` |
+
+You can also run the tools directly through uv, e.g. `uv run ruff format --check .`.
+
 ## License
 
 Do whatever you want with it.
